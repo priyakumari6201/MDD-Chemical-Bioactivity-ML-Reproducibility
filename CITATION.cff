@@ -9,7 +9,7 @@ authors:
   - family-names: "Gupta"
     given-names: "Madhulika"
     affiliation: "Indian Institute of Technology (Indian School of Mines), Dhanbad"
-repository-code: "TO_BE_ADDED_AFTER_GITHUB_PUBLICATION"
+repository-code: "https://github.com/priyakumari6201/MDD-Chemical-Bioactivity-ML-Reproducibility"
 abstract: >
   Reproducibility repository for the disease-informed, structure-based,
   explainable machine-learning framework for prediction of chemical
