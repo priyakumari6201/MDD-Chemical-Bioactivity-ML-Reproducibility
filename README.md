@@ -140,8 +140,7 @@ and five distinct repeated grouped partitions.
 
 ## 02_notebooks
 
-Contains the ten principal computational notebooks used for the reported
-workflow.
+Contains the 11 computational notebooks included in the reported and portable reproducibility workflow.
 
 The notebooks retain their original numbering so that the analytical sequence
 and project provenance remain clear.
@@ -231,8 +230,7 @@ or post-manuscript analyses not used in the reported results.
 
 ## File integrity
 
-05_documentation/FILE_MANIFEST.csv records the relative path, file size,
-extension, and MD5 checksum of repository files.
+05_documentation/FILE_MANIFEST.csv records the relative path, file size, extension, and SHA256 checksum of repository files.
 
 The checksums can be used to verify whether archived files have changed.
 
