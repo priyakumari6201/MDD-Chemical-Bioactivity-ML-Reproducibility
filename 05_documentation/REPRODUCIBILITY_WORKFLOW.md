@@ -2,19 +2,13 @@
 
 ## Purpose
 
-This document describes the recommended execution order for reproducing the
-principal computational analyses reported in the manuscript:
+This document describes the recommended execution order for reproducing the principal computational analyses reported in the manuscript:
 
-**Disease-Informed Explainable Machine Learning for Structure-Based Prediction
-of Chemical Bioactivity across Major Depressive Disorder-Associated Molecular Targets**
+**Disease-Informed Explainable Machine Learning for Structure-Based Prediction of Chemical Bioactivity across Major Depressive Disorder-Associated Molecular Targets**
 
-The notebooks retain their original project numbering because they represent
-different stages of a larger research workflow.
+The notebooks retain their original project numbering because they represent different stages of a larger research workflow.
 
-Only the notebooks required for the analyses reported in the manuscript are
-included in this reproducibility package.
-
----
+Only the notebooks required for the analyses reported in the manuscript are included in this reproducibility package.
 
 ## Recommended execution order
 
@@ -64,8 +58,7 @@ Notebook:
 
 Purpose:
 
-- Produces the final GWAS-derived gene set used for integration with
-  transcriptomic evidence.
+- Produces the final GWAS-derived gene set used for integration with transcriptomic evidence.
 - Preserves gene identifiers and evidence provenance.
 
 ---
@@ -118,8 +111,7 @@ Final integrated disease-evidence universe:
 - Unique union: **2,003**
 - Shared between both sources: **29**
 
-The transcriptomic component is treated as disease-associated evidence and not
-as proof of genetic causality.
+The transcriptomic component is treated as disease-associated evidence and not as proof of genetic causality.
 
 ---
 
@@ -133,8 +125,7 @@ Purpose:
 
 - Constructs the chemical universe used for ToxCast/Tox21 integration.
 - Standardizes chemical identifiers.
-- Resolves available chemical identity information for downstream bioactivity
-  processing.
+- Resolves available chemical identity information for downstream bioactivity processing.
 
 This stage provides the chemical backbone used for chemical-target integration.
 
@@ -150,14 +141,13 @@ Purpose:
 
 - Integrates ToxCast/Tox21 assay activity information.
 - Applies assay-quality and cytotoxicity-aware filtering.
-- Distinguishes reliable activity, reliable inactivity, and insufficiently
-  resolved observations.
+- Distinguishes reliable activity, reliable inactivity, and insufficiently resolved observations.
 - Supports construction of target-specific labels.
 
 The activity-label framework distinguishes:
 
 - active observations;
-- sufficiently tested inactive observations;
+- sufficiently tested inactive observations; and
 - unresolved or ambiguous observations.
 
 Unknown observations are not automatically treated as negatives.
@@ -175,8 +165,7 @@ Purpose:
 - Maps disease-associated genes to ToxCast/Tox21 targets.
 - Constructs chemical-by-target modelling matrices.
 - Applies the final target-specific activity-label definitions.
-- Identifies the MDD-associated molecular targets with sufficient modelling
-  support.
+- Identifies the MDD-associated molecular targets with sufficient modelling support.
 
 Final supervised modelling set:
 
@@ -222,11 +211,11 @@ Final structure universe:
 
 Molecular representations:
 
-- **40** compact RDKit descriptors
-- **2,048-bit** chirality-aware Morgan ECFP4 binary fingerprints
-- **2,048-dimensional** Morgan ECFP4 count fingerprints
+- 40 compact RDKit descriptors
+- 2,048-bit chirality-aware Morgan ECFP4 binary fingerprints
+- 2,048-dimensional Morgan ECFP4 count fingerprints
 
-Important final files:
+Important final files include:
 
 - `Chemical_Stereo_Corrected_Exact_Structure_RDKit_Compact_Descriptors.csv`
 - `Chemical_Stereo_Corrected_RDKit_Compact_Descriptor_Panel.csv`
@@ -234,8 +223,7 @@ Important final files:
 - molecular-feature row mapping
 - stereo-family-aware leakage-block assignments
 
-Earlier parent-structure representations should not be used for reproducing the
-reported modelling analyses.
+Earlier parent-structure representations should not be used for reproducing the reported modelling analyses.
 
 ---
 
@@ -275,23 +263,20 @@ Supporting metrics may include:
 - recall
 - F1 score
 
-Because positive-class prevalence differs substantially across targets,
-PR-AUC is interpreted together with the corresponding prevalence baseline.
+Because positive-class prevalence differs substantially across targets, PR-AUC is interpreted together with the corresponding prevalence baseline.
 
 ---
 
 ## Final model interpretation
 
-The reported cross-target mean PR-AUC values summarize heterogeneous
-target-specific classification problems.
+The reported cross-target mean PR-AUC values summarize heterogeneous target-specific classification problems.
 
-They should not be interpreted as the performance of a single universal
-classifier.
+They should not be interpreted as the performance of a single universal classifier.
 
 The final models are intended for:
 
 - target-specific chemical prioritization;
-- comparative structure-bioactivity assessment;
+- comparative structure-bioactivity assessment; and
 - hypothesis generation.
 
 They are not intended to function as standalone toxicological decision systems.
@@ -300,21 +285,17 @@ They are not intended to function as standalone toxicological decision systems.
 
 ## Explainability workflow
 
-Primary XAI analysis is restricted to targets for which the same
-model/representation combination was selected across all five validation
-repeats.
+Primary XAI analysis is restricted to targets for which the same model/representation combination was selected across all five validation repeats.
 
 Seven targets met this 5/5 stability criterion.
 
 For cross-target comparison:
 
 - feature contributions are normalized within each target;
-- raw SHAP magnitudes from different model families are not directly averaged;
+- raw SHAP magnitudes from different model families are not directly averaged; and
 - recurrent descriptors are interpreted at broader physicochemical levels.
 
-SHAP results describe the behaviour of the fitted models within the analysed
-chemical space and should not be interpreted as direct evidence of biological
-causality or molecular mechanism.
+SHAP results describe the behaviour of the fitted models within the analysed chemical space and should not be interpreted as direct evidence of biological causality or molecular mechanism.
 
 ---
 
@@ -342,7 +323,7 @@ Key files include:
 
 ---
 
-## Cross-validation files
+## Cross-validation audit files
 
 The final validation records are stored in:
 
@@ -356,36 +337,39 @@ These files document:
 - repeat diversity;
 - fold-level target support;
 - candidate partition auditing;
-- invalid-class-support checks;
-- leakage-violation checks;
+- class-support auditing;
+- leakage-violation auditing; and
 - final validation configuration.
 
-The empty leakage-violation and invalid-support files are retained because they
-document that the final validation audit did not identify these problems.
+Audit files are retained as part of the reproducibility record, including files documenting the absence of detected leakage violations in the final validation framework.
 
 ---
 
 ## Reproduction recommendations
 
-For inspection of the reported manuscript analyses, users may begin directly
-with the processed data included in this repository.
+For manuscript-level reproduction using the frozen inputs included in this repository, users are recommended to begin with:
 
-For reconstruction from source resources, execute the notebooks in the order
-listed above and obtain the required raw third-party data from the original
-providers.
+`02_notebooks/07_05_Reproduce_Final_Manuscript_Results.ipynb`
 
-The exact archived repository version associated with the manuscript should be
-used for reproduction.
+This portable notebook uses the packaged modelling inputs, molecular features, and final stereo-family-aware grouped cross-validation assignments and provides the most direct route for reproducing the final modelling analyses.
 
-Do not substitute earlier exploratory structure files, parent-structure
-fingerprints, or pre-repair cross-validation assignments for the final
-stereo-corrected and stereo-family-aware files included here.
+For reconstruction of upstream analytical stages from source resources, the numbered notebooks may be executed in the order described above. Required third-party source data should be obtained from their original providers as documented in:
+
+`05_documentation/EXTERNAL_DATA_SOURCES.md`
+
+The exact archived repository version associated with the manuscript should be used for reproduction.
+
+Earlier exploratory structure files, parent-structure representations, or pre-repair cross-validation assignments should not be substituted for the final stereo-corrected and stereo-family-aware files provided in the repository.
+
+As an additional quality-control step, selected stages of the packaged workflow were independently re-executed using the frozen repository inputs and final grouped cross-validation framework. Regenerated outputs for the tested stages agreed with the corresponding original computational reference results. Further details are provided in:
+
+`05_documentation/REPRODUCIBILITY_STATUS.md`
 
 ---
 
 ## Integrity checking
 
-File paths, file sizes, and MD5 checksums are recorded in:
+File paths, file sizes, and SHA256 checksums are recorded in:
 
 `05_documentation/FILE_MANIFEST.csv`
 
