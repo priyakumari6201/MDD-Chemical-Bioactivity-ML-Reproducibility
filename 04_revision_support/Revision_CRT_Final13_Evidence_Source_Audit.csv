@@ -1,0 +1,14 @@
+Ensembl_ID,Integrated_Gene_Symbol,In_GWAS,In_Transcriptomics,Evidence_Stream_Category,Integrated_Evidence_Category,Method_Count,GWAS_Evidence_Tier,Region_Support_Count,Region_Support,Transcriptomic_Evidence_Tier,ToxCast_Assay_Endpoint_Count,ToxCast_Target_Available
+ENSG00000101017,CD40,True,False,GWAS_only,Tier B3: Two-method GWAS support,2.0,Tier 3: Two-method support,,,,3,True
+ENSG00000110848,CD69,False,True,Transcriptomic_only,Tier C2: Significant in one brain region,,,1.0,sACC_only,Tier 2: Significant in one region,3,True
+ENSG00000169248,CXCL11,False,True,Transcriptomic_only,Tier C2: Significant in one brain region,,,1.0,sACC_only,Tier 2: Significant in one region,2,True
+ENSG00000120738,EGR1,False,True,Transcriptomic_only,Tier C2: Significant in one brain region,,,1.0,sACC_only,Tier 2: Significant in one region,2,True
+ENSG00000091831,ESR1,True,False,GWAS_only,Tier B4: Single-method GWAS support,1.0,Tier 4: Single-method support,,,,30,True
+ENSG00000140009,ESR2,True,False,GWAS_only,Tier B2: Three-method GWAS support,3.0,Tier 2: Three-method support,,,,13,True
+ENSG00000138685,FGF2,False,True,Transcriptomic_only,Tier C2: Significant in one brain region,,,1.0,sACC_only,Tier 2: Significant in one region,1,True
+ENSG00000170345,FOS,False,True,Transcriptomic_only,Tier C1: Significant in both brain regions,,,2.0,Shared_sACC_and_Amygdala,Tier 1: Significant in both regions,2,True
+ENSG00000025434,NR1H3,True,False,GWAS_only,Tier B4: Single-method GWAS support,1.0,Tier 4: Single-method support,,,,2,True
+ENSG00000113580,NR3C1,True,False,GWAS_only,Tier B4: Single-method GWAS support,1.0,Tier 4: Single-method support,,,,17,True
+ENSG00000153234,NR4A2,False,True,Transcriptomic_only,Tier C1: Significant in both brain regions,,,2.0,Shared_sACC_and_Amygdala,Tier 1: Significant in both regions,3,True
+ENSG00000007372,PAX6,True,False,GWAS_only,Tier B2: Three-method GWAS support,3.0,Tier 2: Three-method support,,,,1,True
+ENSG00000126351,THRA,False,True,Transcriptomic_only,Tier C2: Significant in one brain region,,,1.0,sACC_only,Tier 2: Significant in one region,11,True

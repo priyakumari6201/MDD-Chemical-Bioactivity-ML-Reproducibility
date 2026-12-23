@@ -1,0 +1,43 @@
+{
+  "analysis": "Consolidated comparison of all completed core structure-based gene models",
+  "primary_metric": "PR_AUC",
+  "models_included": [
+    "Descriptor_LR",
+    "Descriptor_HGB",
+    "Descriptor_RF",
+    "Descriptor_ExtraTrees",
+    "Descriptor_XGBoost",
+    "ECFP4_LR",
+    "ECFP4_LinearSVM",
+    "Combined_LR"
+  ],
+  "representations": {
+    "Descriptor": [
+      "Descriptor_LR",
+      "Descriptor_HGB",
+      "Descriptor_RF",
+      "Descriptor_ExtraTrees",
+      "Descriptor_XGBoost"
+    ],
+    "ECFP4": [
+      "ECFP4_LR",
+      "ECFP4_LinearSVM"
+    ],
+    "Combined": [
+      "Combined_LR"
+    ]
+  },
+  "aligned_fold_rows": 325,
+  "genes": 13,
+  "gene_repeat_rows": 65,
+  "guardrails": [
+    "PR-AUC is the primary cross-model comparison endpoint.",
+    "All models are compared on the same frozen stereo-family-aware repeated grouped CV folds.",
+    "Unknown labels remain excluded rather than treated as negatives.",
+    "Fixed model results are used for the consolidated benchmark comparison; nested-tuning sensitivity analyses are not substituted into the main comparison.",
+    "Model winner status is descriptive and based on mean PR-AUC across the frozen outer evaluations.",
+    "Repeat consistency is reported separately to avoid relying only on pooled fold means.",
+    "No naive p-values are calculated across dependent repeated-CV folds.",
+    "Model performance does not imply biological causality."
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and repository release."
+title: "MDD Chemical Bioactivity ML Reproducibility"
+version: "1.0.0"
+type: software
+authors:
+  - family-names: "Kumari"
+    given-names: "Priya"
+  - family-names: "Gupta"
+    given-names: "Madhulika"
+    affiliation: "Indian Institute of Technology (Indian School of Mines), Dhanbad"
+repository-code: "TO_BE_ADDED_AFTER_GITHUB_PUBLICATION"
+abstract: >
+  Reproducibility repository for the disease-informed, structure-based,
+  explainable machine-learning framework for prediction of chemical
+  bioactivity across major depressive disorder-associated molecular targets.
+keywords:
+  - major depressive disorder
+  - ToxCast
+  - Tox21
+  - machine learning
+  - chemical bioactivity
+  - explainable artificial intelligence
+  - SHAP
+  - molecular descriptors
+  - molecular fingerprints
+license: "Other"

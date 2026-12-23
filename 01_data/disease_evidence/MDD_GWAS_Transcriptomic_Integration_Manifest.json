@@ -1,0 +1,112 @@
+{
+  "Notebook": "01_07_Integrate_GWAS_and_Transcriptomic_MDD_Evidence",
+  "Created_UTC": "2026-07-21T10:53:35.041888+00:00",
+  "Project_Title": "AI-Driven Chemical Exposome Mapping of Molecular Vulnerability in Major Depressive Disorder",
+  "Primary_Evidence_Streams": [
+    "Meng et al. primary MDD GWAS",
+    "Goes et al. primary MDD brain transcriptomics"
+  ],
+  "Excluded_From_Primary_Integration": [
+    "Open Targets curated and knowledgebase evidence"
+  ],
+  "Input_GWAS_File": "01_MDD_Gene_Evidence/02_Processed/Primary_MDD_GWAS/MDD_Primary_GWAS_All_Prioritised_Genes.csv",
+  "Input_Transcriptomic_File": "01_MDD_Gene_Evidence/02_Processed/Primary_MDD_Transcriptomics/MDD_Primary_Transcriptomic_All_Significant_Genes.csv",
+  "Counts": {
+    "GWAS_Genes": 1223,
+    "Transcriptomic_Genes": 809,
+    "Shared_Genes": 29,
+    "GWAS_Only_Genes": 1194,
+    "Transcriptomic_Only_Genes": 780,
+    "Combined_Unique_Genes": 2003,
+    "Tier_A1_Genes": 3,
+    "Tier_A2_Genes": 6,
+    "Tier_A3_Genes": 20
+  },
+  "Integration_Key": "Ensembl gene ID",
+  "Primary_Audit_Status": {
+    "Input_Selection": "PASS",
+    "Identifier_Standardisation": "PASS",
+    "Overlap": "PASS",
+    "Symbol_Resolution": "PASS",
+    "Master_Matrix": "PASS"
+  },
+  "Outputs": [
+    {
+      "Output_Label": "Master_Matrix",
+      "File_Name": "MDD_GWAS_Transcriptomic_Master_Matrix.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/04_Final/Integrated_MDD_Gene_Evidence/MDD_GWAS_Transcriptomic_Master_Matrix.csv",
+      "Size_Bytes": 495840,
+      "SHA256": "a5214afa827258da872bba0e7b3acb3bd62ab1376c2f84d1aef232678688a2bd"
+    },
+    {
+      "Output_Label": "Core_Gene_Evidence",
+      "File_Name": "MDD_Integrated_Core_Gene_Evidence.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/04_Final/Integrated_MDD_Gene_Evidence/MDD_Integrated_Core_Gene_Evidence.csv",
+      "Size_Bytes": 406041,
+      "SHA256": "20615e93910f1ac420393d93759faa744b8e6f80ec9ce617e32c17cc818d4820"
+    },
+    {
+      "Output_Label": "Convergent_Genes",
+      "File_Name": "MDD_GWAS_Transcriptomic_Convergent_Genes.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/04_Final/Integrated_MDD_Gene_Evidence/MDD_GWAS_Transcriptomic_Convergent_Genes.csv",
+      "Size_Bytes": 12573,
+      "SHA256": "8103db9cbc6726b1625c92733578d756686ce2881658615545f8e3c708b22292"
+    },
+    {
+      "Output_Label": "High_Confidence_Convergent_Genes",
+      "File_Name": "MDD_High_Confidence_Convergent_Genes.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/04_Final/Integrated_MDD_Gene_Evidence/MDD_High_Confidence_Convergent_Genes.csv",
+      "Size_Bytes": 1885,
+      "SHA256": "125c82fb2b61e9fcc14e9437c557251ef5fcd5b6b92d3e156aa02d4b6c11dc31"
+    },
+    {
+      "Output_Label": "Multi_Method_Convergent_Genes",
+      "File_Name": "MDD_Multi_Method_Convergent_Genes.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/04_Final/Integrated_MDD_Gene_Evidence/MDD_Multi_Method_Convergent_Genes.csv",
+      "Size_Bytes": 4328,
+      "SHA256": "30139754cacbb7230436655b18f7faaa75666e77a3aeb9fee44ac46c491e1981"
+    },
+    {
+      "Output_Label": "GWAS_Only_Genes",
+      "File_Name": "MDD_GWAS_Only_Genes.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/02_Processed/Integrated_MDD_Gene_Evidence/MDD_GWAS_Only_Genes.csv",
+      "Size_Bytes": 278451,
+      "SHA256": "f92fa56c40521728b3caa3af3fb3d9c43fdb6c8d33e64b74b5065486db4f081a"
+    },
+    {
+      "Output_Label": "Transcriptomic_Only_Genes",
+      "File_Name": "MDD_Transcriptomic_Only_Genes.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/02_Processed/Integrated_MDD_Gene_Evidence/MDD_Transcriptomic_Only_Genes.csv",
+      "Size_Bytes": 206018,
+      "SHA256": "a7021934bd4f58ac248faf85378a0a7928cb26800b4d2caaf9686db52d041841"
+    },
+    {
+      "Output_Label": "Integrated_Category_Summary",
+      "File_Name": "MDD_Integrated_Evidence_Category_Summary.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/03_Audits/Integrated_MDD_Gene_Evidence/MDD_Integrated_Evidence_Category_Summary.csv",
+      "Size_Bytes": 522,
+      "SHA256": "b7710e8094d90cd03a8d82b8f8ad3b3ba784780ad9617508fe9f7779e33ca255"
+    },
+    {
+      "Output_Label": "Overlap_Summary",
+      "File_Name": "MDD_GWAS_Transcriptomic_Overlap_Summary.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/03_Audits/Integrated_MDD_Gene_Evidence/MDD_GWAS_Transcriptomic_Overlap_Summary.csv",
+      "Size_Bytes": 170,
+      "SHA256": "8abbed13f64f7da0fbf7f9c376e5010f801ed4423961353ecf29307b17e3db5a"
+    },
+    {
+      "Output_Label": "Symbol_Mismatch_Resolution",
+      "File_Name": "MDD_Integrated_Symbol_Mismatch_Resolution.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/03_Audits/Integrated_MDD_Gene_Evidence/MDD_Integrated_Symbol_Mismatch_Resolution.csv",
+      "Size_Bytes": 1427,
+      "SHA256": "7ea98e750a8672df930e1c202dc1a02ce0c32f30b922a6156661235519de1201"
+    },
+    {
+      "Output_Label": "Input_File_Decisions",
+      "File_Name": "MDD_Integration_Input_File_Decisions.csv",
+      "Relative_Path": "01_MDD_Gene_Evidence/03_Audits/Integrated_MDD_Gene_Evidence/MDD_Integration_Input_File_Decisions.csv",
+      "Size_Bytes": 2133,
+      "SHA256": "76eaa63cc5e2deb6907c164f978f283772b1059b35c0d82f00166868db245761"
+    }
+  ]
+}

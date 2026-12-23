@@ -1,0 +1,14 @@
+Target,MDD_Evidence_Source,MDD_Evidence_Category,GWAS_Method_Count,Transcriptomic_Region_Support,ToxCast_Endpoint_Count
+CD40,GWAS_only,Tier B3: Two-method GWAS support,2.0,,3
+ESR1,GWAS_only,Tier B4: Single-method GWAS support,1.0,,30
+ESR2,GWAS_only,Tier B2: Three-method GWAS support,3.0,,13
+NR1H3,GWAS_only,Tier B4: Single-method GWAS support,1.0,,2
+NR3C1,GWAS_only,Tier B4: Single-method GWAS support,1.0,,17
+PAX6,GWAS_only,Tier B2: Three-method GWAS support,3.0,,1
+CD69,Transcriptomic_only,Tier C2: Significant in one brain region,,sACC_only,3
+CXCL11,Transcriptomic_only,Tier C2: Significant in one brain region,,sACC_only,2
+EGR1,Transcriptomic_only,Tier C2: Significant in one brain region,,sACC_only,2
+FGF2,Transcriptomic_only,Tier C2: Significant in one brain region,,sACC_only,1
+FOS,Transcriptomic_only,Tier C1: Significant in both brain regions,,Shared_sACC_and_Amygdala,2
+NR4A2,Transcriptomic_only,Tier C1: Significant in both brain regions,,Shared_sACC_and_Amygdala,3
+THRA,Transcriptomic_only,Tier C2: Significant in one brain region,,sACC_only,11

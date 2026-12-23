@@ -1,0 +1,18 @@
+Manuscript_Element,Claim_or_Result,Repository_Evidence,Evidence_Present
+Abstract / dataset construction,"2,003 MDD-associated genes",01_data/disease_evidence/MDD_GWAS_Transcriptomic_Master_Matrix.csv,True
+Methods 2.1,"1,223 GWAS-prioritized genes",01_data/disease_evidence/MDD_Primary_GWAS_All_Prioritised_Genes.csv,True
+Methods 2.1,809 transcriptomically supported genes,01_data/disease_evidence/MDD_Primary_Transcriptomic_All_Significant_Genes.csv,True
+Methods 2.1,29 genes shared between GWAS and transcriptomic evidence,01_data/disease_evidence/MDD_GWAS_Transcriptomic_Convergent_Genes.csv,True
+Methods 2.2,13 final supervised-learning targets,04_revision_support/Revision_CRT_Final13_MDD_Evidence_Table.csv,True
+Methods 2.3,"4,984 unique chemical structures",01_data/chemical_structures/Chemical_Stereo_Corrected_Unique_Exact_Structure_Universe.csv,True
+Methods 2.3,40 molecular descriptors,01_data/molecular_features/Chemical_Stereo_Corrected_Frozen_40_Descriptor_Matrix.csv,True
+Methods 2.3,"2,048-bit chirality-aware ECFP4 representation",01_data/molecular_features/Chemical_Stereo_Corrected_Exact_Structure_Morgan_ECFP4_2048_Binary.npz,True
+Methods 2.4,"2,559 stereo-family-aware leakage blocks",01_data/cross_validation/Chemical_Stereo_Corrected_Stereo_Family_Aware_Leakage_Blocks.csv,True
+Methods 2.4,5 repeats × 5 folds grouped CV,01_data/cross_validation/Chemical_Stereo_Corrected_Final_Stereo_Family_Aware_Repeated_Grouped_CV_Structure_Assignments.csv,True
+Figure 3 / Section 3.3,Comparison of eight model-representation combinations,03_results/performance/FINAL_All_Core_Models_Consolidated_Comparison_Audit.json,True
+Table 1 / Section 3.4,Target-specific best PR-AUC and prevalence enrichment,03_results/performance/FINAL_Per_Gene_PR_AUC_vs_Prevalence_Baseline.csv,True
+Table 1 / Section 3.5,Repeat-level model-selection consistency and XAI category,03_results/performance/FINAL_XAI_Eligibility_and_Selected_Model_Per_Gene.csv,True
+Figure 4a,Within-target normalized descriptor importance,03_results/xai/FINAL_Seven_Primary_XAI_Genes_Consensus_Descriptor_Landscape.csv,True
+Figure 4b / Table 2,Cross-target top-10 descriptor recurrence,03_results/xai/FINAL_Manuscript_Ready_Consensus_Descriptor_Interpretation.csv,True
+Section 3.6,Seven Primary XAI target summaries,03_results/xai/FINAL_Seven_Primary_XAI_Genes_Explainability_Summary.csv,True
+Reproducibility,Portable modeling and manuscript-result reproduction workflow,02_notebooks/07_05_Reproduce_Final_Manuscript_Results.ipynb,True

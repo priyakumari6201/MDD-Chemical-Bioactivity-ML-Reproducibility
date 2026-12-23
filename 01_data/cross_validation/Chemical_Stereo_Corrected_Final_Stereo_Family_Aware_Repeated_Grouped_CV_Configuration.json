@@ -1,0 +1,18 @@
+{
+    "structure_count": 4984,
+    "stereo_family_aware_leakage_block_count": 2559,
+    "targets": 21,
+    "gene_targets": 13,
+    "primary_pathway_targets": 4,
+    "secondary_pathway_targets": 4,
+    "cv_repeats": 5,
+    "cv_folds": 5,
+    "candidate_partitions_per_repeat": 40,
+    "base_seed": 260808,
+    "partition_diversity_definition": "Canonical SHA256 signature after sorting block memberships within folds and sorting folds, therefore invariant to fold-label permutation.",
+    "stereo_family_grouping_rule": "Corrected_Standardized_Parent_NonIsomeric_SMILES",
+    "all_exact_structures_remain_independent_modeling_rows": true,
+    "unique_partitions_modulo_fold_label_permutations": 5,
+    "leakage_block_fold_violations": 0,
+    "invalid_target_repeat_fold_class_support_rows": 0
+}

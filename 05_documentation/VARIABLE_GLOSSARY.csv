@@ -1,0 +1,24 @@
+Variable,Meaning,Typical_Values,Used_In
+Molecular_Feature_Row_Index,Stable row index linking the final chemical structure universe to molecular feature matrices and modelling inputs.,0–4983,"Final master table, descriptor matrix, feature-row mapping"
+Matrix_Row_Position,"Explicit zero-based matrix row position used to preserve alignment among descriptor, fingerprint and modelling matrices.",0–4983,Final molecular-feature row mapping
+Corrected_Exact_Isomeric_Structure_Group_ID,Identifier for the final stereo-corrected exact isomeric chemical structure.,EXACTISO_...,"Final master table, descriptors, feature-row mapping"
+Corrected_Standardized_Parent_InChIKey,Standardized parent-structure InChIKey retained as a chemical identity field after structure correction.,27-character InChIKey,"Final master table, descriptors, feature-row mapping"
+Stereo_Family_Aware_Leakage_Block_ID,Structural grouping identifier used to keep related stereochemical families within the same cross-validation block.,STEREOLEAK_...,"Leakage-block table, final master table, CV assignments"
+Repeat_1_Fold ... Repeat_5_Fold,Fold assignment for each of the five repeated grouped cross-validation partitions.,1–5,"Final master table, structure assignments, feature-row mapping"
+Target label,"Target-specific supervised-learning label. 1 denotes active, 0 denotes sufficiently tested reliable inactive, and missing values denote unresolved or insufficiently supported observations.","1, 0, NaN",Final gene modelling master table
+PR_AUC,Area under the precision-recall curve; primary predictive-performance metric used for target-specific classification.,0–1,Final performance summaries
+Positive_Class_Prevalence,Fraction of labelled observations belonging to the positive class for a target; provides the natural PR-AUC baseline.,0–1,Prevalence and performance comparison tables
+PR_AUC_to_Prevalence_Ratio,"Ratio of model PR-AUC to positive-class prevalence, used to describe prevalence-relative enrichment.",>=0,Prevalence-relative performance audit
+Repeat_Consistency,Number of validation repeats in which the same model/representation combination was selected as best for a target.,1/5 to 5/5,XAI eligibility table
+XAI_Tier,Explainability eligibility category based primarily on model-selection stability across repeated validation.,"Primary, Secondary, Exploratory",XAI eligibility and selected-model summary
+Normalized_SHAP,Within-target normalized feature contribution used for cross-target comparison of model-derived descriptor importance.,Normalized within target,Consensus XAI analyses
+Descriptor_Recurrence,Number of Primary XAI target models in which a descriptor appears among the selected recurrent important features.,1–7,Consensus descriptor landscape
+Molecular_Weight,Molecular mass descriptor calculated from the standardized structure.,Continuous,RDKit descriptor matrix
+LogP_Crippen,RDKit Crippen estimate of molecular lipophilicity.,Continuous,RDKit descriptor matrix
+Molar_Refractivity_Crippen,Crippen molar refractivity descriptor reflecting molecular size and electronic polarizability.,Continuous,RDKit descriptor matrix and XAI interpretation
+Topological_Polar_Surface_Area,Topological polar surface area used as a descriptor of molecular polarity.,Continuous,RDKit descriptor matrix
+Bertz_Complexity,Topological molecular complexity descriptor.,Continuous,RDKit descriptor matrix and XAI interpretation
+Balaban_J,Graph-based topological index describing molecular connectivity and structural complexity.,Continuous,RDKit descriptor matrix and XAI interpretation
+Kappa1 / Kappa2 / Kappa3,Hall-Kier molecular shape and connectivity indices.,Continuous,RDKit descriptor matrix and XAI interpretation
+Hall_Kier_Alpha,Hall-Kier correction factor used in molecular shape/connectivity characterization.,Continuous,RDKit descriptor matrix
+QED,Quantitative estimate of drug-likeness; used here as a composite molecular property descriptor rather than a mechanistic variable.,0–1,RDKit descriptor matrix and XAI interpretation
